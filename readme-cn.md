@@ -1,7 +1,7 @@
 # 欢迎使用Thera
 ![](https://img.alicdn.com/tps/TB1meI7OVXXXXXcXXXXXXXXXXXX-1024-460.png)
 
-Thera是一个集合多个动态语言进行无线开发的研发工具，它主要支持weex.luaview.react natieve等。这个项目是由志愿者共同管理、规划、研发的开源项目。这个项目的发起者是阿里巴巴天猫技术部，我们欢迎更多的朋友贡献想法、代码和文档。我们希望认识更多的贡献者。
+Thera是一个集合多个动态语言进行无线开发的研发工具，它主要支持[weex](https://weex-project.io/).luaview.react native等。这个项目是由志愿者共同管理、规划、研发的开源项目。这个项目的发起者是阿里巴巴天猫技术部，我们欢迎更多的朋友贡献想法、代码和文档。我们希望认识更多的贡献者。
 
 ## 如何使用Thera进行开发动态语言开发
 在主流的动态语言开发上，我们会选择主流的React Native、weex等，在Thera上我们首先选择的语言是weex，以下是Thera的实用feature
