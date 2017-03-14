@@ -63,15 +63,15 @@ IDE运行时，联调设备只能有一台。
 ----
 
 
-## Installing
-#### Prerequisites
- [GitLab](http://gitlab.alibaba-inc.com/project-falcon/Thera)
+## 安装与二次开发
+#### 所依赖的子项目
+ [TheraPackages](https://github.com/TheraPackages)
 
-#### macOS
-Download the latest [Thera release](http://www.google.com/)
+#### 支持 macOS
+下载地址 [Thera release](https://github.com/alibaba/Thera/releases)
 
-#### Windows & Linux
-The new skyscraper is still under construction.
+#### 支持Windows & Linux
+目前还在开发中，很快将会推出.
 
 
 
