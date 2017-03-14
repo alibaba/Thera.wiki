@@ -89,3 +89,6 @@ IDE运行时，联调设备只能有一台。
 ## License
 [MIT](http://gitlab.alibaba-inc.com/project-falcon/Thera/blob/develop/LICENSE.md)
 
+## 问题与解答
+[传送门](https://github.com/alibaba/Thera/wiki/F&Q)
+
