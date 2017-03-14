@@ -73,6 +73,9 @@ IDE运行时，联调设备只能有一台。
 #### 支持Windows & Linux
 目前还在开发中，很快将会推出.
 
+#### 对Vue的支持
+目前还没有对Vue进行支持，请注意使用.we是旧的we语法，而不是.vue文件的vue语法。将在下个里程碑支持.vue
+
 
 
 ## PMC Members & Committers
