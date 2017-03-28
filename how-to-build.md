@@ -7,7 +7,9 @@
 We recommend using nvm to manage node version.
 
 ## build 
-npm install && script/build --install
+`npm install && script/build --install`
+
+In china you can use `cnpm install && script/build --install` instead
 
 ## FAQ
 
