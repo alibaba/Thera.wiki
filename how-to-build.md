@@ -1,5 +1,6 @@
 ## dependencies
 
+* osx 10.12 or higher version is tested.
 * node version v6.7.0
 * npm version 3.10.3
 * nvm version 0.33.1
