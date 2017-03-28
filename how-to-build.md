@@ -1,0 +1,15 @@
+## dependencies
+
+* node version v6.7.0
+* npm version 3.10.3
+* nvm version 0.33.1
+
+We recommend using nvm to manage node version.
+
+## build 
+npm install && script/build --install
+
+## FAQ
+
+### 1 install https://atom.io/download/electron/v1.3.13/iojs-v1.3.13.tar.gz failed
+iojs-v1.3.13.tar.gz stores on amazon S3. Use a vpn to download it. 
