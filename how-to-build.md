@@ -8,9 +8,13 @@
 We recommend using nvm to manage node version.
 
 ## build 
+### 1 install npm dependencies  
 `npm install`  
+### 2 install package script dependencies  
 `cd script && npm install && cd ..`   
-`apm/node_modules && git clone https://github.com/TheraPackages/apm.git atom-package-manager && cd atom-package-manager && npm install`
+### 3 checkout apm and install 
+`apm/node_modules && git clone https://github.com/TheraPackages/apm.git atom-package-manager && cd atom-package-manager && npm install`  
+### 4 build thera and install to application 
 `script/build --install`
 
 In china you can use `cnpm install && script/build --install` instead  
