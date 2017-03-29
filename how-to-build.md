@@ -8,7 +8,9 @@
 We recommend using nvm to manage node version.
 
 ## build 
-`npm install && script/build --install`
+`npm install`  
+`cd script && npm install && cd ..`   
+`script/build --install`
 
 In china you can use `cnpm install && script/build --install` instead
 
@@ -18,5 +20,3 @@ In china you can use `cnpm install && script/build --install` instead
 iojs-v1.3.13.tar.gz stores on amazon S3. Use a vpn to download it.   
 If you use shadowsocks you can follow [this](http://droidyue.com/blog/2016/04/04/set-shadowsocks-proxy-for-terminal/) to setup your terminal.
 
-### 2 script/build failed. Cannot find module `github-download`  
-cd script && npm install
