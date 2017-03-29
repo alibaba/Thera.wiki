@@ -12,7 +12,8 @@ We recommend using nvm to manage node version.
 `cd script && npm install && cd ..`   
 `script/build --install`
 
-In china you can use `cnpm install && script/build --install` instead
+In china you can use `cnpm install && script/build --install` instead  
+if there is still error, plz check our [travis-ci config](https://github.com/alibaba/Thera/blob/master/.travis.yml#L8-L11) and [travis_before_script](https://github.com/alibaba/Thera/blob/master/travis_before_script.sh).
 
 ## FAQ
 
