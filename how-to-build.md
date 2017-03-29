@@ -21,3 +21,5 @@ if there is still error, plz check our [travis-ci config](https://github.com/ali
 iojs-v1.3.13.tar.gz stores on amazon S3. Use a vpn to download it.   
 If you use shadowsocks you can follow [this](http://droidyue.com/blog/2016/04/04/set-shadowsocks-proxy-for-terminal/) to setup your terminal.
 
+### 2 After build complete, run thera goes error. `module version mismatch Expected 49, got 48`. 
+npm native module version mismatch with electron. Rebuild it with `npm rebuild --runtime=electron --target=1.3.6 --disturl=https://atom.io/download/atom-shell --abi=49` and install again.
