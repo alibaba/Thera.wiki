@@ -10,6 +10,7 @@ We recommend using nvm to manage node version.
 ## build 
 `npm install`  
 `cd script && npm install && cd ..`   
+`apm/node_modules && git clone https://github.com/TheraPackages/apm.git atom-package-manager && cd atom-package-manager && npm install`
 `script/build --install`
 
 In china you can use `cnpm install && script/build --install` instead  
@@ -24,3 +25,7 @@ If you use shadowsocks you can follow [this](http://droidyue.com/blog/2016/04/04
 ### 2 After build complete, run thera goes error. `module version mismatch Expected 49, got 48`.
 ![version mismatch](https://img.alicdn.com/tfs/TB1C0tIQpXXXXbLXVXXXXXXXXXX-399-365.jpg)   
 npm native module version mismatch with electron. Rebuild it with `npm rebuild --runtime=electron --target=1.3.6 --disturl=https://atom.io/download/atom-shell --abi=49` and build again.
+
+### 3 `apm/node_modules/atom-package-manager/script/postinstall.sh: Permission denied` when apm install.
+Sometimes apm does not have the permission to execute. `chmod +x apm/node_modules/atom-package-manager/bin` can fix this issue.
+
