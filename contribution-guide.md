@@ -12,3 +12,6 @@ Add package version to `packageDependencies`, and add package dependencies to `d
 
 ### as attach package
 Simply add package git url to `attach-package` in pakcage.json. Thera will get reset of it done.
+
+## code format 
+We use both coffee and javascript same as atom. We recommend you install and use [linter-js-standard](https://atom.io/packages/linter-js-standard).
