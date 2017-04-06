@@ -34,3 +34,7 @@ npm native module version mismatch with electron. Rebuild it with `npm rebuild -
 ### 3 `apm/node_modules/atom-package-manager/script/postinstall.sh: Permission denied` when apm install.
 Sometimes apm does not have the permission to execute. `chmod +x apm/node_modules/atom-package-manager/bin` can fix this issue.
 
+### 4 Error: ENFILE: file table overflow
+Thera opens lots of files when building, sometimes exceed the limit of system max files. We can change the system limit.  
+You can follow the link to change it. [http://docs.basho.com/riak/kv/2.0.2/using/performance/open-files-limit/#mac-os-x](http://docs.basho.com/riak/kv/2.0.2/using/performance/open-files-limit/#mac-os-x)
+
