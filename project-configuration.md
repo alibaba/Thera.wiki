@@ -9,9 +9,9 @@
     "pathAndroid": "${attachPackage}/weex-run/resources/Preview.apk",
     "appidAndroid": "com.alibaba.falcon/com.alibaba.falcon.activity.MainActivity"
   },
-  "type": "test",
-  "transformPath":"${workspaceRoot}/out",
+  "type": "weex",
   "notifyOnSync": true,
+  "transformPath":"${workspaceRoot}/out",
   "mock": [
     {
       "path": "data.data.cmAboveResult.modules",
@@ -20,4 +20,5 @@
     }
   ]
 }
+
 ```
