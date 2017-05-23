@@ -39,7 +39,16 @@ Sometimes apm does not have the permission to execute. `chmod +x apm/node_module
 ### 4 Error: ENFILE: file table overflow
 Thera opens lots of files when building, sometimes exceed the limit of system max files. We can change the system limit.  
 
-`ulimit -n 10240`
+> Run these in terminal:
 
-Follow the link to go deeper.   
-[http://docs.basho.com/riak/kv/2.0.2/using/performance/open-files-limit/#mac-os-x](http://docs.basho.com/riak/kv/2.0.2/using/performance/open-files-limit/#mac-os-x)
+> echo kern.maxfiles=65536 | sudo tee -a /etc/sysctl.conf
+> echo kern.maxfilesperproc=65536 | sudo tee -a /etc/sysctl.conf
+> sudo sysctl -w kern.maxfiles=65536
+> sudo sysctl -w kern.maxfilesperproc=65536
+> ulimit -n 65536 65536    
+> Add this to ~/.bash_profile
+> 
+> ulimit -n 65536 65536
+
+Source:    
+[https://github.com/karma-runner/karma/issues/1979#issuecomment-217994084](https://github.com/karma-runner/karma/issues/1979#issuecomment-217994084)
