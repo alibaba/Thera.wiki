@@ -29,7 +29,7 @@ If you use shadowsocks you can follow [this](http://droidyue.com/blog/2016/04/04
 
 ### 2 After build complete, run thera goes error. `module version mismatch Expected 49, got 48`.
 ![version mismatch](https://img.alicdn.com/tfs/TB1C0tIQpXXXXbLXVXXXXXXXXXX-399-365.jpg)   
-npm native module version mismatch with electron. Rebuild it with `npm rebuild --runtime=electron --target=1.3.6 --disturl=https://atom.io/download/atom-shell --abi=49` and build again.
+npm native module version mismatch with electron. Rebuild it with `npm rebuild --runtime=electron --target=1.3.15 --disturl=https://atom.io/download/atom-shell --abi=49` and build again.
 
 The target version matches the version of electron, which is defined in project root `package.json` file.
 
